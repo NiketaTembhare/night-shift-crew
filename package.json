@@ -2,13 +2,20 @@
   "name": "night-shift-crew",
   "version": "1.0.0",
   "description": "AI agents that fix SonarQube issues overnight",
-  "main": "index.js",
+  "main": "index.mjs",
+  "type": "module",
   "scripts": {
+    "start": "node index.mjs",
     "test": "node --test --test-concurrency=1 workflow.test.mjs"
   },
-  "keywords": [],
+  "keywords": [
+    "omega",
+    "sonarqube",
+    "ai-agents",
+    "night-shift"
+  ],
   "author": "",
-  "license": "ISC",
+  "license": "MIT",
   "dependencies": {
     "@future-agi/omega-core": "^1.5.0",
     "@future-agi/omega-memory": "^1.5.0",
